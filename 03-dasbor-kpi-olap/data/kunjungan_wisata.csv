@@ -1,0 +1,577 @@
+tahun,kuartal,bulan,destinasi,provinsi,asal_wisatawan,saluran,kunjungan,pendapatan,skor_kepuasan
+2024,K1,1,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1213,509588000,4.06
+2024,K1,1,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,940,383875000,4.28
+2024,K1,1,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,595,251313000,4.33
+2024,K1,1,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,629,515400000,4.15
+2024,K1,1,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,710,571482000,4.31
+2024,K1,1,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,277,228048000,4.47
+2024,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2171,212737000,4.23
+2024,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,1607,148871000,4.13
+2024,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1068,105816000,4.46
+2024,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,125,21607000,3.85
+2024,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,136,24689000,4.27
+2024,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,67,12340000,4.43
+2024,K1,1,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2529,433585000,3.97
+2024,K1,1,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,1907,339785000,3.89
+2024,K1,1,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1126,202649000,4.11
+2024,K1,1,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,317,109500000,4.1
+2024,K1,1,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,339,120770000,3.99
+2024,K1,1,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,164,55971000,4.13
+2024,K1,1,Kawah Ijen,Jawa Timur,Domestik,Langsung,1188,237639000,4.31
+2024,K1,1,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,838,179582000,4.36
+2024,K1,1,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,567,114338000,4.2
+2024,K1,1,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,408,158379000,4.21
+2024,K1,1,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,496,200411000,4.17
+2024,K1,1,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,222,92894000,4.34
+2024,K1,2,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1247,526872000,4.25
+2024,K1,2,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1019,428061000,4.21
+2024,K1,2,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,547,238572000,4.21
+2024,K1,2,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,540,410801000,4.34
+2024,K1,2,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,656,528580000,4.16
+2024,K1,2,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,282,234521000,4.34
+2024,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,1965,186406000,4.08
+2024,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,1704,162816000,4.28
+2024,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,992,97363000,4.19
+2024,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,108,19863000,4.54
+2024,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,139,25128000,4.0
+2024,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,64,11948000,4.39
+2024,K1,2,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2335,401987000,3.99
+2024,K1,2,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,1676,309148000,4.14
+2024,K1,2,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1023,183208000,4.0
+2024,K1,2,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,289,103110000,4.0
+2024,K1,2,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,293,103150000,4.0
+2024,K1,2,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,149,53284000,4.17
+2024,K1,2,Kawah Ijen,Jawa Timur,Domestik,Langsung,1152,245196000,4.36
+2024,K1,2,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,881,189997000,4.39
+2024,K1,2,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,540,113309000,4.29
+2024,K1,2,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,364,146513000,4.24
+2024,K1,2,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,473,195823000,4.25
+2024,K1,2,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,199,82855000,4.3
+2024,K1,3,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1469,642586000,4.26
+2024,K1,3,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1148,483126000,4.42
+2024,K1,3,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,580,231764000,4.5
+2024,K1,3,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,579,454974000,4.46
+2024,K1,3,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,695,569559000,4.44
+2024,K1,3,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,307,240176000,4.32
+2024,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2241,204834000,4.45
+2024,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,1916,175720000,4.25
+2024,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1036,97767000,4.22
+2024,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,136,23491000,4.44
+2024,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,145,25376000,4.33
+2024,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,66,12317000,4.28
+2024,K1,3,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2612,482135000,4.07
+2024,K1,3,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2206,382354000,4.18
+2024,K1,3,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1179,218277000,3.7
+2024,K1,3,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,298,105426000,3.97
+2024,K1,3,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,352,119485000,3.96
+2024,K1,3,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,154,51847000,4.02
+2024,K1,3,Kawah Ijen,Jawa Timur,Domestik,Langsung,1195,250890000,4.32
+2024,K1,3,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,969,199945000,4.18
+2024,K1,3,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,555,112122000,4.36
+2024,K1,3,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,461,190338000,4.09
+2024,K1,3,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,461,192284000,4.42
+2024,K1,3,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,213,87395000,4.18
+2024,K2,4,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1570,670636000,4.41
+2024,K2,4,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1063,449228000,4.27
+2024,K2,4,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,662,279107000,4.45
+2024,K2,4,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,679,545529000,4.42
+2024,K2,4,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,713,557293000,4.28
+2024,K2,4,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,309,240756000,4.45
+2024,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2674,245679000,4.22
+2024,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,1991,183196000,4.11
+2024,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1118,106280000,4.26
+2024,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,133,23561000,4.53
+2024,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,149,25719000,4.08
+2024,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,73,13064000,4.44
+2024,K2,4,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2514,434259000,4.06
+2024,K2,4,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2246,407372000,4.01
+2024,K2,4,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1345,238476000,4.03
+2024,K2,4,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,348,120386000,3.84
+2024,K2,4,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,412,138312000,4.03
+2024,K2,4,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,185,65664000,4.13
+2024,K2,4,Kawah Ijen,Jawa Timur,Domestik,Langsung,1373,298747000,4.19
+2024,K2,4,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1007,220924000,4.05
+2024,K2,4,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,571,122733000,4.28
+2024,K2,4,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,475,185537000,4.31
+2024,K2,4,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,562,230962000,4.45
+2024,K2,4,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,220,91317000,4.44
+2024,K2,5,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1557,643639000,4.12
+2024,K2,5,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1108,470896000,4.23
+2024,K2,5,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,634,256313000,4.19
+2024,K2,5,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,729,554330000,4.44
+2024,K2,5,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,808,635497000,4.23
+2024,K2,5,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,348,269916000,4.36
+2024,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2387,227738000,4.15
+2024,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2081,195656000,4.06
+2024,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1091,99993000,4.4
+2024,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,146,25731000,4.31
+2024,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,159,29974000,4.11
+2024,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,74,13558000,4.17
+2024,K2,5,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,3201,576989000,3.98
+2024,K2,5,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2395,423232000,4.17
+2024,K2,5,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1344,230100000,4.13
+2024,K2,5,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,389,135421000,3.98
+2024,K2,5,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,429,152986000,4.1
+2024,K2,5,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,195,69698000,3.93
+2024,K2,5,Kawah Ijen,Jawa Timur,Domestik,Langsung,1319,286104000,4.26
+2024,K2,5,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1053,224160000,4.37
+2024,K2,5,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,625,130910000,4.34
+2024,K2,5,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,452,182657000,4.15
+2024,K2,5,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,504,209015000,4.51
+2024,K2,5,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,257,104618000,4.23
+2024,K2,6,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1963,835930000,4.4
+2024,K2,6,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1508,610430000,4.36
+2024,K2,6,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,863,380540000,4.38
+2024,K2,6,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,908,730554000,4.31
+2024,K2,6,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,969,808487000,4.07
+2024,K2,6,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,426,344845000,4.51
+2024,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2885,274315000,4.47
+2024,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2328,215884000,4.4
+2024,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1250,119851000,4.32
+2024,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,168,30449000,4.23
+2024,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,192,36294000,4.37
+2024,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,79,14411000,4.48
+2024,K2,6,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,3502,625484000,4.1
+2024,K2,6,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2997,566261000,3.76
+2024,K2,6,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1460,263225000,4.06
+2024,K2,6,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,398,141386000,4.13
+2024,K2,6,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,481,170791000,4.0
+2024,K2,6,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,208,70197000,3.99
+2024,K2,6,Kawah Ijen,Jawa Timur,Domestik,Langsung,1577,319719000,4.25
+2024,K2,6,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1426,298998000,4.26
+2024,K2,6,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,799,171593000,4.18
+2024,K2,6,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,595,233792000,4.41
+2024,K2,6,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,703,269864000,4.08
+2024,K2,6,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,300,119173000,4.27
+2024,K3,7,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,2121,853633000,4.31
+2024,K3,7,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1620,667610000,4.25
+2024,K3,7,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,974,397873000,4.24
+2024,K3,7,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,923,766540000,4.43
+2024,K3,7,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,1122,927343000,4.24
+2024,K3,7,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,507,393265000,4.34
+2024,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,3615,338224000,4.33
+2024,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2874,269798000,4.18
+2024,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1441,140222000,4.27
+2024,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,188,35073000,4.25
+2024,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,214,39945000,4.24
+2024,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,101,17746000,4.32
+2024,K3,7,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,4330,784178000,4.07
+2024,K3,7,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,3051,543757000,4.07
+2024,K3,7,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1590,292395000,3.95
+2024,K3,7,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,497,177162000,3.9
+2024,K3,7,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,584,206666000,4.17
+2024,K3,7,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,242,80363000,3.95
+2024,K3,7,Kawah Ijen,Jawa Timur,Domestik,Langsung,1825,376752000,4.47
+2024,K3,7,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1320,278833000,4.21
+2024,K3,7,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,794,163972000,4.22
+2024,K3,7,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,686,273056000,4.2
+2024,K3,7,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,788,309342000,4.38
+2024,K3,7,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,300,123912000,4.32
+2024,K3,8,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1841,735934000,4.33
+2024,K3,8,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1435,610545000,4.43
+2024,K3,8,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,786,336473000,4.28
+2024,K3,8,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,813,637744000,4.3
+2024,K3,8,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,939,746584000,4.24
+2024,K3,8,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,425,341444000,4.25
+2024,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,3362,325175000,4.25
+2024,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2394,225600000,4.28
+2024,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1343,130574000,4.66
+2024,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,198,36303000,4.27
+2024,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,199,35371000,4.23
+2024,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,99,18475000,4.24
+2024,K3,8,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,3324,597722000,4.22
+2024,K3,8,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2709,500052000,4.03
+2024,K3,8,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1530,269166000,4.07
+2024,K3,8,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,419,136910000,3.9
+2024,K3,8,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,491,160610000,3.97
+2024,K3,8,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,230,80751000,3.83
+2024,K3,8,Kawah Ijen,Jawa Timur,Domestik,Langsung,1671,350299000,4.42
+2024,K3,8,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1361,280811000,4.38
+2024,K3,8,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,746,154147000,4.45
+2024,K3,8,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,646,249360000,4.63
+2024,K3,8,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,644,268454000,4.4
+2024,K3,8,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,294,112688000,4.19
+2024,K3,9,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1499,611627000,4.22
+2024,K3,9,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1143,481336000,4.32
+2024,K3,9,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,654,282692000,4.27
+2024,K3,9,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,670,537808000,4.54
+2024,K3,9,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,807,632765000,4.42
+2024,K3,9,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,344,275585000,4.3
+2024,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2281,217807000,4.49
+2024,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,1766,173070000,4.28
+2024,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1124,102093000,4.28
+2024,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,147,27704000,4.27
+2024,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,146,25740000,4.19
+2024,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,69,12064000,4.27
+2024,K3,9,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2535,441955000,4.1
+2024,K3,9,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2161,390772000,4.14
+2024,K3,9,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1121,196149000,3.9
+2024,K3,9,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,335,117402000,4.11
+2024,K3,9,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,353,118607000,3.99
+2024,K3,9,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,152,49877000,3.97
+2024,K3,9,Kawah Ijen,Jawa Timur,Domestik,Langsung,1346,288444000,4.34
+2024,K3,9,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1082,219581000,4.21
+2024,K3,9,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,552,119588000,4.19
+2024,K3,9,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,488,188300000,4.36
+2024,K3,9,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,486,202988000,4.32
+2024,K3,9,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,251,99368000,4.37
+2024,K4,10,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1369,595459000,4.21
+2024,K4,10,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1109,463008000,4.0
+2024,K4,10,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,673,285673000,4.51
+2024,K4,10,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,667,511819000,4.44
+2024,K4,10,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,656,534733000,4.25
+2024,K4,10,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,297,240350000,4.25
+2024,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2178,216180000,4.33
+2024,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,1976,190502000,4.3
+2024,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1118,109284000,4.27
+2024,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,119,21525000,4.41
+2024,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,160,29863000,4.23
+2024,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,70,12710000,4.3
+2024,K4,10,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2885,517016000,3.88
+2024,K4,10,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2228,407859000,3.9
+2024,K4,10,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1131,198589000,3.94
+2024,K4,10,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,310,109476000,3.88
+2024,K4,10,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,361,123836000,4.08
+2024,K4,10,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,145,50037000,4.06
+2024,K4,10,Kawah Ijen,Jawa Timur,Domestik,Langsung,1146,250829000,4.19
+2024,K4,10,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1004,212421000,4.25
+2024,K4,10,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,552,115672000,4.55
+2024,K4,10,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,402,154065000,4.34
+2024,K4,10,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,448,179373000,4.29
+2024,K4,10,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,228,87070000,4.62
+2024,K4,11,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1497,604827000,4.55
+2024,K4,11,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1191,490567000,4.24
+2024,K4,11,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,648,267322000,4.45
+2024,K4,11,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,658,525824000,4.19
+2024,K4,11,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,808,639553000,4.14
+2024,K4,11,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,332,272057000,4.31
+2024,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2495,239171000,4.28
+2024,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2076,194946000,4.3
+2024,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,988,93535000,4.36
+2024,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,140,24682000,4.37
+2024,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,154,28451000,4.46
+2024,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,70,13208000,4.33
+2024,K4,11,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2574,457227000,4.01
+2024,K4,11,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2022,360517000,4.05
+2024,K4,11,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1141,197281000,4.12
+2024,K4,11,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,304,100814000,3.99
+2024,K4,11,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,362,127523000,3.74
+2024,K4,11,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,155,51248000,3.96
+2024,K4,11,Kawah Ijen,Jawa Timur,Domestik,Langsung,1432,292256000,4.42
+2024,K4,11,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1042,227559000,4.12
+2024,K4,11,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,594,118947000,4.62
+2024,K4,11,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,475,195986000,4.22
+2024,K4,11,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,516,214819000,4.55
+2024,K4,11,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,250,101251000,4.23
+2024,K4,12,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,2197,880941000,4.45
+2024,K4,12,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1493,596165000,4.39
+2024,K4,12,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,913,365959000,4.34
+2024,K4,12,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,956,766438000,4.28
+2024,K4,12,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,1044,834503000,4.16
+2024,K4,12,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,419,329414000,4.26
+2024,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,3379,319850000,4.3
+2024,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2549,232211000,4.32
+2024,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1543,141872000,4.31
+2024,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,191,33914000,4.45
+2024,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,205,37543000,4.33
+2024,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,92,17018000,4.35
+2024,K4,12,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,3528,662999000,4.14
+2024,K4,12,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,3154,566264000,3.84
+2024,K4,12,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1759,322532000,3.94
+2024,K4,12,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,426,138429000,4.13
+2024,K4,12,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,507,181471000,3.88
+2024,K4,12,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,234,80127000,4.0
+2024,K4,12,Kawah Ijen,Jawa Timur,Domestik,Langsung,1759,378351000,4.15
+2024,K4,12,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1335,276908000,4.21
+2024,K4,12,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,764,157291000,4.22
+2024,K4,12,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,634,248081000,4.14
+2024,K4,12,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,709,296256000,4.19
+2024,K4,12,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,326,131243000,4.46
+2025,K1,1,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1382,578784000,4.45
+2025,K1,1,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1134,484002000,4.24
+2025,K1,1,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,598,241796000,4.22
+2025,K1,1,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,655,509730000,4.23
+2025,K1,1,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,742,580007000,4.4
+2025,K1,1,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,301,242294000,4.44
+2025,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2238,219668000,4.26
+2025,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,1850,171773000,4.32
+2025,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1140,110768000,4.34
+2025,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,145,25938000,4.22
+2025,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,149,26392000,4.38
+2025,K1,1,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,63,11046000,4.44
+2025,K1,1,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2875,528501000,4.01
+2025,K1,1,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2309,422465000,3.88
+2025,K1,1,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1147,198233000,3.88
+2025,K1,1,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,345,116746000,4.11
+2025,K1,1,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,386,129410000,3.69
+2025,K1,1,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,174,58601000,3.92
+2025,K1,1,Kawah Ijen,Jawa Timur,Domestik,Langsung,1425,291546000,4.27
+2025,K1,1,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1047,213173000,4.3
+2025,K1,1,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,546,113863000,4.19
+2025,K1,1,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,443,176702000,4.24
+2025,K1,1,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,466,182348000,4.46
+2025,K1,1,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,220,86006000,4.34
+2025,K1,2,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1348,593563000,4.2
+2025,K1,2,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1137,498858000,4.19
+2025,K1,2,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,583,248896000,4.44
+2025,K1,2,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,670,526679000,4.26
+2025,K1,2,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,691,536009000,4.19
+2025,K1,2,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,322,267480000,4.36
+2025,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2454,240132000,4.19
+2025,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,1912,188270000,4.26
+2025,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,922,85279000,4.38
+2025,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,129,24016000,4.45
+2025,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,144,25185000,4.35
+2025,K1,2,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,60,10524000,4.31
+2025,K1,2,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2406,437475000,3.75
+2025,K1,2,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2075,370376000,3.71
+2025,K1,2,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1115,208677000,4.04
+2025,K1,2,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,305,100666000,4.03
+2025,K1,2,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,364,119503000,4.17
+2025,K1,2,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,170,58457000,4.14
+2025,K1,2,Kawah Ijen,Jawa Timur,Domestik,Langsung,1234,261587000,4.38
+2025,K1,2,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,895,187316000,4.38
+2025,K1,2,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,589,118737000,4.51
+2025,K1,2,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,421,175492000,4.3
+2025,K1,2,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,442,179634000,3.97
+2025,K1,2,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,211,80496000,4.47
+2025,K1,3,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1535,660636000,4.42
+2025,K1,3,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1183,475430000,4.3
+2025,K1,3,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,715,301020000,4.2
+2025,K1,3,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,660,545459000,4.35
+2025,K1,3,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,811,666024000,4.29
+2025,K1,3,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,373,303454000,4.52
+2025,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2508,244274000,4.16
+2025,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2036,195699000,4.39
+2025,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1104,108633000,4.37
+2025,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,153,27906000,4.22
+2025,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,154,27572000,4.46
+2025,K1,3,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,74,13077000,4.33
+2025,K1,3,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,3067,572438000,4.07
+2025,K1,3,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2381,426084000,4.27
+2025,K1,3,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1264,227912000,4.1
+2025,K1,3,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,381,127003000,3.97
+2025,K1,3,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,433,149580000,3.95
+2025,K1,3,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,192,66569000,4.09
+2025,K1,3,Kawah Ijen,Jawa Timur,Domestik,Langsung,1437,298934000,4.18
+2025,K1,3,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1056,213034000,4.36
+2025,K1,3,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,603,130729000,4.14
+2025,K1,3,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,489,196465000,4.38
+2025,K1,3,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,526,215344000,4.22
+2025,K1,3,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,229,91186000,4.37
+2025,K2,4,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1583,662598000,4.11
+2025,K2,4,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1214,534132000,4.16
+2025,K2,4,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,766,309371000,4.25
+2025,K2,4,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,716,592209000,4.38
+2025,K2,4,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,874,662735000,4.31
+2025,K2,4,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,349,284315000,4.35
+2025,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2958,293965000,4.25
+2025,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2164,205912000,4.29
+2025,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1238,115129000,4.4
+2025,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,143,27097000,4.38
+2025,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,188,34932000,4.44
+2025,K2,4,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,81,14457000,4.37
+2025,K2,4,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2866,540135000,3.98
+2025,K2,4,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2533,446232000,3.99
+2025,K2,4,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1489,269541000,4.07
+2025,K2,4,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,407,138006000,3.89
+2025,K2,4,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,392,135935000,4.07
+2025,K2,4,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,183,59762000,3.99
+2025,K2,4,Kawah Ijen,Jawa Timur,Domestik,Langsung,1455,307815000,4.36
+2025,K2,4,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1174,253552000,4.18
+2025,K2,4,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,625,134937000,4.34
+2025,K2,4,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,484,197758000,4.18
+2025,K2,4,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,574,221027000,4.21
+2025,K2,4,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,264,100396000,4.48
+2025,K2,5,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1578,660527000,4.41
+2025,K2,5,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1220,537732000,4.36
+2025,K2,5,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,742,316939000,4.29
+2025,K2,5,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,760,581786000,4.38
+2025,K2,5,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,890,682608000,4.12
+2025,K2,5,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,390,306481000,4.25
+2025,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,3027,277146000,4.39
+2025,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2309,216950000,4.42
+2025,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1295,122667000,4.37
+2025,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,177,31864000,4.49
+2025,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,198,36079000,4.23
+2025,K2,5,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,89,16120000,4.23
+2025,K2,5,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,3571,632826000,4.18
+2025,K2,5,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2517,472172000,3.92
+2025,K2,5,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1566,272066000,3.76
+2025,K2,5,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,430,150203000,4.07
+2025,K2,5,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,418,137574000,4.22
+2025,K2,5,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,180,60429000,3.95
+2025,K2,5,Kawah Ijen,Jawa Timur,Domestik,Langsung,1484,326331000,4.23
+2025,K2,5,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1305,268325000,4.08
+2025,K2,5,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,678,147735000,4.14
+2025,K2,5,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,482,201635000,4.07
+2025,K2,5,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,566,228682000,4.26
+2025,K2,5,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,293,120862000,4.38
+2025,K2,6,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,2132,899077000,4.27
+2025,K2,6,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1709,723221000,4.28
+2025,K2,6,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,913,390561000,4.28
+2025,K2,6,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,970,802995000,4.26
+2025,K2,6,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,997,830429000,4.16
+2025,K2,6,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,499,399687000,4.25
+2025,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,3618,348401000,4.46
+2025,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2638,261470000,4.16
+2025,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1391,133445000,4.06
+2025,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,194,33687000,4.34
+2025,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,238,44515000,4.39
+2025,K2,6,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,92,16150000,4.28
+2025,K2,6,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,3675,693663000,3.82
+2025,K2,6,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2806,517202000,4.05
+2025,K2,6,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1744,309246000,3.83
+2025,K2,6,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,487,171793000,4.13
+2025,K2,6,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,554,185708000,3.95
+2025,K2,6,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,233,79177000,4.12
+2025,K2,6,Kawah Ijen,Jawa Timur,Domestik,Langsung,1831,368723000,4.22
+2025,K2,6,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1361,287056000,4.38
+2025,K2,6,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,841,181339000,4.39
+2025,K2,6,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,618,251864000,4.28
+2025,K2,6,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,755,310503000,4.36
+2025,K2,6,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,294,113723000,4.21
+2025,K3,7,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,2207,887936000,4.39
+2025,K3,7,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1701,700758000,4.47
+2025,K3,7,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,1009,438260000,4.39
+2025,K3,7,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,1157,958887000,4.33
+2025,K3,7,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,1142,874114000,4.52
+2025,K3,7,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,559,438772000,4.37
+2025,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,4106,400244000,4.41
+2025,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,3155,297295000,4.21
+2025,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1588,153664000,4.33
+2025,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,235,41345000,4.33
+2025,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,238,43290000,4.26
+2025,K3,7,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,112,19751000,4.38
+2025,K3,7,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,4549,852423000,3.91
+2025,K3,7,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,3402,609899000,3.96
+2025,K3,7,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1959,360305000,3.99
+2025,K3,7,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,493,173731000,3.8
+2025,K3,7,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,587,194317000,4.16
+2025,K3,7,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,261,89785000,3.96
+2025,K3,7,Kawah Ijen,Jawa Timur,Domestik,Langsung,1882,397557000,4.53
+2025,K3,7,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1780,356715000,4.41
+2025,K3,7,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,893,180611000,4.34
+2025,K3,7,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,652,271693000,4.31
+2025,K3,7,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,803,306007000,4.3
+2025,K3,7,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,360,150399000,4.14
+2025,K3,8,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1945,813059000,4.33
+2025,K3,8,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1828,766029000,4.4
+2025,K3,8,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,989,423456000,4.4
+2025,K3,8,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,1023,845216000,4.37
+2025,K3,8,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,1192,932727000,4.3
+2025,K3,8,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,442,336083000,4.35
+2025,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,3589,356215000,4.4
+2025,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2857,257938000,4.33
+2025,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1434,131689000,4.34
+2025,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,186,33341000,4.42
+2025,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,210,39453000,4.37
+2025,K3,8,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,110,19024000,4.44
+2025,K3,8,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,4471,798235000,4.18
+2025,K3,8,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,3341,617984000,4.05
+2025,K3,8,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1938,347070000,4.11
+2025,K3,8,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,493,172353000,4.01
+2025,K3,8,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,564,195183000,4.07
+2025,K3,8,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,225,79854000,4.22
+2025,K3,8,Kawah Ijen,Jawa Timur,Domestik,Langsung,1813,380398000,4.49
+2025,K3,8,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1559,314319000,3.99
+2025,K3,8,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,845,175104000,4.35
+2025,K3,8,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,679,281134000,4.25
+2025,K3,8,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,767,318733000,4.57
+2025,K3,8,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,345,137253000,4.27
+2025,K3,9,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1577,646430000,4.33
+2025,K3,9,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1240,545110000,4.28
+2025,K3,9,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,770,310347000,4.09
+2025,K3,9,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,748,625999000,4.3
+2025,K3,9,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,892,717637000,4.35
+2025,K3,9,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,342,266536000,4.44
+2025,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2697,268637000,4.23
+2025,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,1973,183041000,4.13
+2025,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1285,125119000,4.12
+2025,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,155,27054000,4.42
+2025,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,157,28790000,4.04
+2025,K3,9,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,70,12927000,4.08
+2025,K3,9,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,3223,558914000,3.99
+2025,K3,9,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2237,412608000,3.93
+2025,K3,9,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1273,221421000,4.02
+2025,K3,9,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,410,144205000,4.13
+2025,K3,9,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,437,150858000,3.99
+2025,K3,9,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,171,61400000,3.97
+2025,K3,9,Kawah Ijen,Jawa Timur,Domestik,Langsung,1358,299032000,4.17
+2025,K3,9,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1031,208329000,4.22
+2025,K3,9,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,603,131822000,4.35
+2025,K3,9,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,481,194322000,4.32
+2025,K3,9,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,553,213543000,4.09
+2025,K3,9,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,251,104613000,4.16
+2025,K4,10,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1693,708970000,4.5
+2025,K4,10,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1300,540317000,4.22
+2025,K4,10,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,622,261537000,4.49
+2025,K4,10,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,693,531402000,4.43
+2025,K4,10,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,730,584207000,4.28
+2025,K4,10,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,321,247614000,4.34
+2025,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2430,228648000,4.31
+2025,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2046,191151000,4.14
+2025,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1091,99774000,4.27
+2025,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,141,24994000,4.42
+2025,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,150,28074000,4.3
+2025,K4,10,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,76,14378000,4.24
+2025,K4,10,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2666,465180000,4.1
+2025,K4,10,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2082,382916000,3.91
+2025,K4,10,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1399,251179000,4.06
+2025,K4,10,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,373,132150000,3.98
+2025,K4,10,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,377,130609000,4.1
+2025,K4,10,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,173,59725000,4.05
+2025,K4,10,Kawah Ijen,Jawa Timur,Domestik,Langsung,1407,292705000,4.1
+2025,K4,10,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1045,213255000,4.24
+2025,K4,10,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,605,121228000,4.54
+2025,K4,10,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,447,175692000,4.16
+2025,K4,10,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,504,198170000,4.36
+2025,K4,10,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,251,95984000,4.4
+2025,K4,11,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,1639,663405000,4.17
+2025,K4,11,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1345,592343000,4.12
+2025,K4,11,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,693,293022000,4.34
+2025,K4,11,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,703,561505000,4.25
+2025,K4,11,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,879,670986000,4.33
+2025,K4,11,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,390,323806000,4.51
+2025,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,2520,231619000,4.35
+2025,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2126,205297000,4.51
+2025,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1180,111976000,4.47
+2025,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,153,27328000,4.17
+2025,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,166,28501000,4.28
+2025,K4,11,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,82,14830000,4.37
+2025,K4,11,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,2982,546386000,3.99
+2025,K4,11,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,2370,440871000,4.2
+2025,K4,11,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1255,230537000,3.81
+2025,K4,11,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,384,131200000,3.83
+2025,K4,11,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,401,138961000,3.97
+2025,K4,11,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,200,71276000,4.02
+2025,K4,11,Kawah Ijen,Jawa Timur,Domestik,Langsung,1459,297931000,4.33
+2025,K4,11,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1180,243848000,4.49
+2025,K4,11,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,625,129860000,4.32
+2025,K4,11,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,499,195871000,4.29
+2025,K4,11,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,544,210979000,4.34
+2025,K4,11,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,269,109189000,4.43
+2025,K4,12,Taman Laut Bunaken,Sulawesi Utara,Domestik,Langsung,2080,877425000,4.24
+2025,K4,12,Taman Laut Bunaken,Sulawesi Utara,Domestik,Agen perjalanan daring,1776,777403000,4.31
+2025,K4,12,Taman Laut Bunaken,Sulawesi Utara,Domestik,Biro perjalanan,971,397813000,4.17
+2025,K4,12,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Langsung,1083,824897000,4.4
+2025,K4,12,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Agen perjalanan daring,1089,841087000,4.24
+2025,K4,12,Taman Laut Bunaken,Sulawesi Utara,Mancanegara,Biro perjalanan,543,451435000,4.44
+2025,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Langsung,3966,372587000,4.3
+2025,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Agen perjalanan daring,2803,266387000,4.29
+2025,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Domestik,Biro perjalanan,1802,168689000,4.21
+2025,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Langsung,193,35053000,4.36
+2025,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Agen perjalanan daring,222,40718000,4.42
+2025,K4,12,Desa Wisata Nglanggeran,DI Yogyakarta,Mancanegara,Biro perjalanan,99,17299000,4.2
+2025,K4,12,Danau Toba Parapat,Sumatera Utara,Domestik,Langsung,4297,775992000,3.85
+2025,K4,12,Danau Toba Parapat,Sumatera Utara,Domestik,Agen perjalanan daring,3123,585292000,4.06
+2025,K4,12,Danau Toba Parapat,Sumatera Utara,Domestik,Biro perjalanan,1961,352902000,4.02
+2025,K4,12,Danau Toba Parapat,Sumatera Utara,Mancanegara,Langsung,520,179592000,4.02
+2025,K4,12,Danau Toba Parapat,Sumatera Utara,Mancanegara,Agen perjalanan daring,577,200671000,4.2
+2025,K4,12,Danau Toba Parapat,Sumatera Utara,Mancanegara,Biro perjalanan,272,89927000,4.04
+2025,K4,12,Kawah Ijen,Jawa Timur,Domestik,Langsung,1814,380682000,4.46
+2025,K4,12,Kawah Ijen,Jawa Timur,Domestik,Agen perjalanan daring,1658,364168000,4.24
+2025,K4,12,Kawah Ijen,Jawa Timur,Domestik,Biro perjalanan,830,176353000,4.29
+2025,K4,12,Kawah Ijen,Jawa Timur,Mancanegara,Langsung,695,267417000,4.38
+2025,K4,12,Kawah Ijen,Jawa Timur,Mancanegara,Agen perjalanan daring,813,331987000,4.34
+2025,K4,12,Kawah Ijen,Jawa Timur,Mancanegara,Biro perjalanan,331,126294000,4.21

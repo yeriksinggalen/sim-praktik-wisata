@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dasbor KPI dan OLAP Kunjungan Wisata</title>
+<style>
+  :root{--dark:#1F4E79;--blue:#DAE8FC;--blueS:#6C8EBF;--green:#D5E8D4;--greenS:#82B366;--orange:#FFE6CC;--orangeS:#D79B00;--purple:#E1D5E7;--purpleS:#9673A6;--gray:#F5F5F5;--ink:#1A1A1A;--mut:#555}
+  *{box-sizing:border-box} body{margin:0;font-family:Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;font-size:14px}
+  header{background:var(--dark);color:#fff;padding:12px 20px;display:flex;justify-content:space-between;align-items:baseline}
+  header h1{font-size:19px;margin:0} header span{font-size:12px;opacity:.85}
+  .wrap{display:grid;grid-template-columns:230px 1fr;gap:16px;padding:16px 20px}
+  aside{background:var(--gray);border:1px solid #ccc;border-radius:8px;padding:12px}
+  aside h3{font-size:13px;margin:12px 0 6px;color:var(--dark)} aside h3:first-child{margin-top:0}
+  aside label{display:block;font-size:13px;margin:3px 0;cursor:pointer}
+  .op{margin-top:14px;font-size:12px;background:#fff;border:1px dashed var(--blueS);border-radius:6px;padding:8px;line-height:1.45}
+  .kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+  .kpi{border:1.5px solid var(--blueS);background:var(--blue);border-radius:8px;padding:10px}
+  .kpi .l{font-size:12px;color:var(--mut)} .kpi .v{font-size:21px;font-weight:bold;margin-top:4px} .kpi .s{font-size:11.5px;margin-top:3px}
+  .kpi.g{background:var(--green);border-color:var(--greenS)} .kpi.o{background:var(--orange);border-color:var(--orangeS)} .kpi.p{background:var(--purple);border-color:var(--purpleS)}
+  .up{color:#2E7D32;font-weight:bold} .down{color:#B71C1C;font-weight:bold}
+  .bar{height:6px;background:#fff;border-radius:3px;margin-top:6px;overflow:hidden} .bar i{display:block;height:100%;background:var(--greenS)}
+  .row{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin-top:14px}
+  .card{border:1px solid #ccc;border-radius:8px;padding:10px 12px}
+  .card h2{font-size:14px;margin:0 0 6px;color:var(--dark)}
+  .ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;margin-bottom:8px}
+  select,button{font:inherit;font-size:13px;padding:3px 6px;border:1px solid var(--blueS);border-radius:5px;background:#fff}
+  button{background:var(--blue);cursor:pointer} button:hover{background:#c5d9f7}
+  table{border-collapse:collapse;width:100%;font-size:13px}
+  th,td{border:1px solid #bbb;padding:4px 7px;text-align:right} th{background:var(--blue)} td:first-child,th:first-child{text-align:left}
+  tr.tot td{font-weight:bold;background:var(--gray)}
+  svg text{font-family:Helvetica,Arial,sans-serif}
+  footer{font-size:11.5px;color:var(--mut);padding:0 20px 14px}
+</style>
+</head>
+<body>
+<header><h1>Dasbor KPI Kunjungan Wisata</h1><span>Data sintetis untuk contoh BUKU SIM, bukan data resmi</span></header>
+<div class="wrap">
+<aside>
+  <h3>Slice: tahun</h3><div id="fTahun"></div>
+  <h3>Slice: kuartal</h3><div id="fKuartal"></div>
+  <h3>Dice: destinasi</h3><div id="fDest"></div>
+  <h3>Dice: asal wisatawan</h3><div id="fAsal"></div>
+  <h3>Dice: saluran pemesanan</h3><div id="fSal"></div>
+  <div class="op" id="opText"></div>
+  <p style="margin-top:10px"><button id="reset">Atur ulang filter</button></p>
+</aside>
+<main>
+  <div class="kpis" id="kpis"></div>
+  <div class="row">
+    <div class="card"><h2>Tren kunjungan bulanan (tahun berjalan dibanding tahun lalu)</h2><svg id="line" width="100%" height="250"></svg></div>
+    <div class="card"><h2>Kunjungan per destinasi</h2><svg id="bars" width="100%" height="250"></svg></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h2>Tabel pivot (OLAP)</h2>
+    <div class="ctl">
+      Baris <select id="pRow"></select>
+      Kolom <select id="pCol"></select>
+      Ukuran <select id="pMea"><option value="kunjungan">Kunjungan</option><option value="pendapatan">Pendapatan (juta Rp)</option></select>
+      <button id="swap">Pivot: tukar baris dan kolom</button>
+      <button id="drill">Drill-down waktu</button>
+      <button id="roll">Roll-up waktu</button>
+    </div>
+    <div id="pivot"></div>
+  </div>
+</main>
+</div>
+<footer>Sumber kode: github.com/yeriksinggalen/sim-praktik-wisata (folder 03-dasbor-kpi-olap). Dasbor berjalan langsung di browser tanpa server.</footer>
+<script src="data/data.js"></script>
+<script>
+const R = DATA.rows, TARGET = DATA.target;
+const DIM = {tahun:'Tahun',kuartal:'Kuartal',bulan:'Bulan',destinasi:'Destinasi',provinsi:'Provinsi',asal_wisatawan:'Asal wisatawan',saluran:'Saluran'};
+const BLN = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const uniq = k => [...new Set(R.map(r=>r[k]))];
+const S = {tahun:'2025', kuartal:new Set(uniq('kuartal')), destinasi:new Set(uniq('destinasi')), asal_wisatawan:new Set(uniq('asal_wisatawan')), saluran:new Set(uniq('saluran')), row:'destinasi', col:'kuartal', mea:'kunjungan'};
+const fmt = n => Math.round(n).toLocaleString('id-ID');
+const rp = n => 'Rp' + (n/1e9).toLocaleString('id-ID',{maximumFractionDigits:2}) + ' M';
+
+function checks(id, key){
+  const el = document.getElementById(id); el.innerHTML='';
+  uniq(key).forEach(v=>{const l=document.createElement('label');const c=document.createElement('input');c.type='checkbox';c.checked=S[key].has(v);
+    c.onchange=()=>{c.checked?S[key].add(v):S[key].delete(v);draw()};l.append(c,' '+v);el.append(l)});
+}
+function radios(){
+  const el=document.getElementById('fTahun'); el.innerHTML='';
+  ['2024','2025','Semua'].forEach(v=>{const l=document.createElement('label');const c=document.createElement('input');c.type='radio';c.name='th';c.checked=S.tahun===v;
+    c.onchange=()=>{S.tahun=v;draw()};l.append(c,' '+v);el.append(l)});
+}
+function base(r){return S.kuartal.has(r.kuartal)&&S.destinasi.has(r.destinasi)&&S.asal_wisatawan.has(r.asal_wisatawan)&&S.saluran.has(r.saluran)}
+const filt = () => R.filter(r=>base(r)&&(S.tahun==='Semua'||String(r.tahun)===S.tahun));
+const sum = (a,k) => a.reduce((s,r)=>s+r[k],0);
+
+function kpis(){
+  const f=filt(), k=sum(f,'kunjungan'), p=sum(f,'pendapatan');
+  const man=sum(f.filter(r=>r.asal_wisatawan==='Mancanegara'),'kunjungan');
+  const sk = f.reduce((s,r)=>s+r.skor_kepuasan*r.kunjungan,0)/(k||1);
+  let growth='-', gcls='', tgt='-', tpct=0, tsub='pilih satu tahun';
+  if(S.tahun!=='Semua'){
+    const prev=R.filter(r=>base(r)&&String(r.tahun)===String(+S.tahun-1)); const kp=sum(prev,'kunjungan');
+    if(kp){const g=(k-kp)/kp*100; growth=(g>=0?'+':'')+g.toFixed(1)+'%'; gcls=g>=0?'up':'down'}
+    const full = S.kuartal.size===4&&S.destinasi.size===4&&S.asal_wisatawan.size===2&&S.saluran.size===3;
+    if(full){tpct=k/TARGET[S.tahun]*100; tgt=tpct.toFixed(1)+'%'; tsub='target '+fmt(TARGET[S.tahun])+' kunjungan'} else tsub='hanya tanpa filter dice';
+  }
+  const K=[['Total kunjungan',fmt(k),S.tahun==='Semua'?'2024 dan 2025':'tahun '+S.tahun,''],
+    ['Pertumbuhan tahunan',`<span class="${gcls}">${growth}</span>`,S.tahun==='Semua'?'pilih satu tahun':'dibanding '+(+S.tahun-1),'g'],
+    ['Capaian target',tgt,tsub+(tpct?`<div class="bar"><i style="width:${Math.min(100,tpct)}%"></i></div>`:''),'g'],
+    ['Pendapatan',rp(p),'tiket dan layanan','o'],
+    ['Pendapatan per kunjungan','Rp'+fmt(p/(k||1)),'rata-rata','o'],
+    ['Porsi mancanegara',(man/(k||1)*100).toFixed(1)+'%','skor kepuasan '+sk.toFixed(2)+' dari 5','p']];
+  document.getElementById('kpis').innerHTML=K.map(([l,v,s,c])=>`<div class="kpi ${c}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
+}
+function line(){
+  const svg=document.getElementById('line'), W=svg.clientWidth||600, H=250, m={l:58,r:14,t:14,b:42};
+  const yr = S.tahun==='Semua'?2025:+S.tahun, ser=[[yr-1,'#9E9E9E'],[yr,'#1F4E79']].filter(([y])=>y>=2024);
+  const val=y=>BLN.map((_,i)=>sum(R.filter(r=>base(r)&&r.tahun===y&&r.bulan===i+1),'kunjungan'));
+  const all=ser.map(([y])=>val(y)), mx=Math.max(1,...all.flat())*1.1;
+  const x=i=>m.l+i*(W-m.l-m.r)/11, y=v=>H-m.b-(v/mx)*(H-m.t-m.b);
+  let g=''; for(let t=0;t<=4;t++){const v=mx*t/4;g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="#e3e3e3"/><text x="${m.l-6}" y="${y(v)+4}" font-size="11" text-anchor="end">${fmt(v)}</text>`}
+  BLN.forEach((b,i)=>g+=`<text x="${x(i)}" y="${H-m.b+16}" font-size="11" text-anchor="middle">${b}</text>`);
+  ser.forEach(([yy,c],k)=>{const d=all[k];if(!d.some(v=>v))return;g+=`<polyline fill="none" stroke="${c}" stroke-width="2.5" points="${d.map((v,i)=>x(i)+','+y(v)).join(' ')}"/>`+d.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${c}"/>`).join('');
+    g+=`<rect x="${m.l+10+k*90}" y="${H-14}" width="14" height="4" fill="${c}"/><text x="${m.l+28+k*90}" y="${H-9}" font-size="12">${yy}</text>`});
+  svg.innerHTML=g;
+}
+function bars(){
+  const svg=document.getElementById('bars'), W=svg.clientWidth||400, f=filt();
+  const d=uniq('destinasi').map(n=>[n,sum(f.filter(r=>r.destinasi===n),'kunjungan')]).filter(v=>v[1]>0).sort((a,b)=>b[1]-a[1]);
+  const mx=Math.max(1,...d.map(v=>v[1])), L=165, bw=W-L-70, cols=['#6C8EBF','#82B366','#D79B00','#9673A6'];
+  svg.innerHTML=d.map(([n,v],i)=>`<text x="${L-8}" y="${30+i*55}" font-size="12" text-anchor="end">${n}</text><rect x="${L}" y="${14+i*55}" width="${Math.max(1,v/mx*bw)}" height="26" rx="3" fill="${cols[i]}"/><text x="${L+v/mx*bw+6}" y="${32+i*55}" font-size="12" font-weight="bold">${fmt(v)}</text>`).join('');
+}
+const TIME=['tahun','kuartal','bulan'];
+function selects(){
+  ['pRow','pCol'].forEach(id=>{const el=document.getElementById(id);el.innerHTML=Object.entries(DIM).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');el.value=S[id==='pRow'?'row':'col']});
+  document.getElementById('pMea').value=S.mea;
+}
+function pivot(){
+  const f=filt(), rk=S.row, ck=S.col, mk=S.mea, div=mk==='pendapatan'?1e6:1;
+  const lab=(k,v)=>k==='bulan'?BLN[v-1]:v;
+  const rows=[...new Set(f.map(r=>r[rk]))].sort((a,b)=>a>b?1:-1), cols=rk===ck?['Total']:[...new Set(f.map(r=>r[ck]))].sort((a,b)=>a>b?1:-1);
+  const cell=(rv,cv)=>sum(f.filter(r=>r[rk]===rv&&(rk===ck||r[ck]===cv)),mk)/div;
+  let h=`<table><tr><th>${DIM[rk]} \\ ${DIM[ck]}</th>${rk===ck?'':cols.map(c=>`<th>${lab(ck,c)}</th>`).join('')}<th>Total</th></tr>`;
+  rows.forEach(rv=>{const v=cols.map(c=>cell(rv,c));h+=`<tr><td>${lab(rk,rv)}</td>${rk===ck?'':v.map(x=>`<td>${fmt(x)}</td>`).join('')}<td><b>${fmt(sum(f.filter(r=>r[rk]===rv),mk)/div)}</b></td></tr>`});
+  h+=`<tr class="tot"><td>Total</td>${rk===ck?'':cols.map(c=>`<td>${fmt(sum(f.filter(r=>r[ck]===c),mk)/div)}</td>`).join('')}<td>${fmt(sum(f,mk)/div)}</td></tr></table>`;
+  document.getElementById('pivot').innerHTML=h;
+}
+function opText(){
+  const sl=[], dc=[];
+  sl.push(S.tahun==='Semua'?'semua tahun':'tahun '+S.tahun);
+  if(S.kuartal.size<4) sl.push('kuartal '+[...S.kuartal].join(', '));
+  [['destinasi',4],['asal_wisatawan',2],['saluran',3]].forEach(([k,n])=>{if(S[k].size<n)dc.push(DIM[k].toLowerCase()+': '+[...S[k]].join(', '))});
+  document.getElementById('opText').innerHTML=`<b>Operasi OLAP aktif</b><br>Slice: ${sl.join('; ')}<br>Dice: ${dc.length?dc.join('; '):'tidak ada'}<br>Pivot: baris ${DIM[S.row].toLowerCase()}, kolom ${DIM[S.col].toLowerCase()}`;
+}
+function draw(){kpis();line();bars();pivot();opText()}
+function init(){radios();checks('fKuartal','kuartal');checks('fDest','destinasi');checks('fAsal','asal_wisatawan');checks('fSal','saluran');selects();draw()}
+document.getElementById('pRow').onchange=e=>{S.row=e.target.value;draw()};
+document.getElementById('pCol').onchange=e=>{S.col=e.target.value;draw()};
+document.getElementById('pMea').onchange=e=>{S.mea=e.target.value;draw()};
+document.getElementById('swap').onclick=()=>{[S.row,S.col]=[S.col,S.row];selects();draw()};
+function step(d){const k=TIME.includes(S.col)?'col':TIME.includes(S.row)?'row':'col';const i=TIME.indexOf(S[k]);S[k]=TIME[Math.max(0,Math.min(2,(i<0?0:i)+d))];selects();draw()}
+document.getElementById('drill').onclick=()=>step(1);
+document.getElementById('roll').onclick=()=>step(-1);
+document.getElementById('reset').onclick=()=>{Object.assign(S,{tahun:'2025',kuartal:new Set(uniq('kuartal')),destinasi:new Set(uniq('destinasi')),asal_wisatawan:new Set(uniq('asal_wisatawan')),saluran:new Set(uniq('saluran')),row:'destinasi',col:'kuartal',mea:'kunjungan'});init()};
+// URL hash untuk tangkapan layar yang dapat diulang, mis. #dice
+window.SET=o=>{Object.assign(S,o);init()};
+window.addEventListener('resize',draw);
+init();
+</script>
+</body>
+</html>

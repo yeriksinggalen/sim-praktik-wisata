@@ -1,0 +1,3 @@
+Runtime error near line 1: FOREIGN KEY constraint failed (19)
+Runtime error near line 1: UNIQUE constraint failed: pembayaran.id_reservasi (19)
+Runtime error near line 1: CHECK constraint failed: status IN ('menunggu','lunas','batal') (19)

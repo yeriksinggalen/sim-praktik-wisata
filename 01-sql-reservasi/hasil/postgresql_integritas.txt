@@ -1,0 +1,6 @@
+ERROR:  insert or update on table "reservasi" violates foreign key constraint "reservasi_id_jadwal_fkey"
+DETAIL:  Key (id_jadwal)=(99) is not present in table "jadwal_layanan".
+ERROR:  duplicate key value violates unique constraint "pembayaran_id_reservasi_key"
+DETAIL:  Key (id_reservasi)=(1) already exists.
+ERROR:  new row for relation "reservasi" violates check constraint "reservasi_status_check"
+DETAIL:  Failing row contains (91, 1, 1, 2, selesai).

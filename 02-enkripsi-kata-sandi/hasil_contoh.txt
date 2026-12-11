@@ -1,0 +1,44 @@
+
+======================================================================
+1. Pendaftaran akun: kata sandi disimpan sebagai hash bcrypt
+======================================================================
+Kata sandi asli        : Pantai#Bunaken2026
+Hash tersimpan (1)     : $2b$12$S4ktUJgZ8CMy0wy96xgyuedyjehdBI6zB3mbHzV.Bbn9kqZRxCjwG
+Hash kata sandi sama(2): $2b$12$ENpwsRjk2PxGb7vhtGqJn.1mnkhPfdW7QjBb4wS2ZaM.WIPuHRzpO
+Kedua hash berbeda?    : True (karena salt acak berbeda)
+Bagian hash            : $2b$ = algoritma, 12 = faktor biaya, 22 karakter berikutnya = salt
+Waktu membuat 1 hash   : 281 ms
+
+======================================================================
+2. Login: kata sandi yang diketik dicocokkan dengan hash
+======================================================================
+Pantai#Bunaken2026     -> BERHASIL
+pantai#bunaken2026     -> DITOLAK
+Pantai#Bunaken2025     -> DITOLAK
+
+======================================================================
+3. Mengapa bukan SHA-256 biasa? Bandingkan kecepatan menebak
+======================================================================
+SHA-256 : 1,807,183 tebakan per detik
+bcrypt  : 3.5 tebakan per detik (faktor biaya 12)
+bcrypt kira-kira 512,929 kali lebih lambat ditebak pada komputer yang sama
+SHA-256 tanpa salt juga selalu memberi hasil sama: 699f05f6cebf3d36158e3bfbc51ee557...
+
+======================================================================
+4. Enkripsi kolom sensitif (nomor identitas wisatawan) dengan AES-256-GCM
+======================================================================
+Teks asli (plaintext)  : 7171010101900001
+Disimpan di database   : JiMSZ2ZHzNIrl2uNUbDRPJ/IWXXQ/Jdiz3PAByAlXFlzj5haJBLxWLy1gfk=
+Panjang kunci          : 256 bit
+
+======================================================================
+5. Dekripsi oleh aplikasi yang memegang kunci
+======================================================================
+Hasil dekripsi         : 7171010101900001
+
+======================================================================
+6. Data diubah tanpa izin atau kunci salah: dekripsi ditolak
+======================================================================
+Satu bit diubah         : DITOLAK (InvalidTag)
+Dipindah ke baris lain  : DITOLAK (InvalidTag)
+Kunci lain              : DITOLAK (InvalidTag)

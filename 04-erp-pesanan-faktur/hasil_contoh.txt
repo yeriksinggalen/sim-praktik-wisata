@@ -1,0 +1,13 @@
+Versi Odoo: 18.0-20261203
+Mata uang perusahaan: IDR
+Pelanggan id 7 | produk {'WIS-SNK': 1, 'WIS-DIV': 2, 'WIS-TRF': 3}
+Penawaran  S00001: status=draft, sebelum pajak=8,300,000, pajak=913,000, total=9,213,000
+Pesanan    S00001: status=sale, status faktur=to invoice
+Faktur     INV/2026/00001: status=posted, pembayaran=not_paid, total=9,213,000, asal=S00001
+Pembayaran INV/2026/00001: status pembayaran=paid, sisa tagihan=0
+   Jurnal faktur: 41000010 Sales                                debit            0 kredit    4,200,000
+   Jurnal faktur: 41000010 Sales                                debit            0 kredit    3,600,000
+   Jurnal faktur: 41000010 Sales                                debit            0 kredit      500,000
+   Jurnal faktur: 21221020 VAT Sales                            debit            0 kredit      913,000
+   Jurnal faktur: 11210010 Account Receivable                   debit    9,213,000 kredit            0
+ID untuk tangkapan layar: {'sale_order': 1, 'invoice': 1, 'partner': 7}

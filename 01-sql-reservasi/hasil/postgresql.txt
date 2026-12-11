@@ -1,0 +1,37 @@
+ id_reservasi |   wisatawan   |        destinasi        |       nama_layanan        | jumlah |  status  |  pembayaran  
+--------------+---------------+-------------------------+---------------------------+--------+----------+--------------
+            1 | Ayu Lestari   | Taman Laut Bunaken      | Snorkeling pagi           |      4 | lunas    | transfer
+            2 | Budi Santoso  | Taman Laut Bunaken      | Snorkeling pagi           |      2 | lunas    | e-wallet
+            3 | Citra Dewi    | Taman Laut Bunaken      | Diving bersertifikat      |      2 | lunas    | kartu kredit
+            4 | Dimas Pratama | Desa Wisata Nglanggeran | Trekking Gunung Api Purba |      6 | lunas    | e-wallet
+            5 | Eka Putri     | Desa Wisata Nglanggeran | Trekking Gunung Api Purba |      3 | menunggu | belum bayar
+            6 | Fajar Nugroho | Desa Wisata Nglanggeran | Kelas membatik            |      5 | lunas    | transfer
+            7 | Gita Maharani | Danau Toba Parapat      | Tur kapal Pulau Samosir   |     10 | lunas    | transfer
+            8 | Hendra Wijaya | Danau Toba Parapat      | Tur kapal Pulau Samosir   |      4 | batal    | belum bayar
+            9 | Ayu Lestari   | Kawah Ijen              | Pendakian blue fire       |      2 | lunas    | e-wallet
+           10 | Budi Santoso  | Kawah Ijen              | Pendakian blue fire       |      8 | menunggu | belum bayar
+           11 | Citra Dewi    | Danau Toba Parapat      | Tur kapal Pulau Samosir   |      6 | lunas    | e-wallet
+           12 | Dimas Pratama | Taman Laut Bunaken      | Snorkeling pagi           |      6 | menunggu | belum bayar
+(12 rows)
+
+        destinasi        | jml_reservasi | jml_wisatawan | pendapatan 
+-------------------------+---------------+---------------+------------
+ Taman Laut Bunaken      |             4 |            14 | 3900000.00
+ Danau Toba Parapat      |             2 |            16 | 2400000.00
+ Desa Wisata Nglanggeran |             3 |            14 | 1050000.00
+ Kawah Ijen              |             2 |            10 |  400000.00
+(4 rows)
+
+      nama_layanan       | kuota | terisi | persen_terisi 
+-------------------------+-------+--------+---------------
+ Snorkeling pagi         |    20 |     12 |          60.0
+ Tur kapal Pulau Samosir |    40 |     16 |          40.0
+(2 rows)
+
+ id_reservasi |   wisatawan   |       nama_layanan        |  tagihan   
+--------------+---------------+---------------------------+------------
+           12 | Dimas Pratama | Snorkeling pagi           | 2100000.00
+           10 | Budi Santoso  | Pendakian blue fire       | 1600000.00
+            5 | Eka Putri     | Trekking Gunung Api Purba |  225000.00
+(3 rows)
+

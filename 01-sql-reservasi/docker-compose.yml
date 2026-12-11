@@ -1,0 +1,15 @@
+# Server database lokal untuk pengujian. Hanya terbuka di komputer sendiri (127.0.0.1)
+# dan tanpa kata sandi, karena hanya untuk belajar. Jangan dipakai di server sungguhan.
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+      MYSQL_DATABASE: wisata
+    ports: ["127.0.0.1:3307:3306"]
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+      POSTGRES_DB: wisata
+    ports: ["127.0.0.1:5433:5432"]
