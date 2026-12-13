@@ -1,5 +1,15 @@
 # SIM Praktik Wisata
 
+<p align="center">
+  <a href="https://yeriksinggalen.github.io/karya-inovasi/sim-praktik-wisata/"><img alt="Coba Versi Online" src="https://img.shields.io/badge/Coba%20Versi%20Online-Buka%20Simulasi-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <b>Versi online:</b> <a href="https://yeriksinggalen.github.io/karya-inovasi/sim-praktik-wisata/">https://yeriksinggalen.github.io/karya-inovasi/sim-praktik-wisata/</a><br>
+  <b>Dasbor KPI dan OLAP:</b> <a href="https://yeriksinggalen.github.io/karya-inovasi/sim-praktik-wisata/dasbor/">https://yeriksinggalen.github.io/karya-inovasi/sim-praktik-wisata/dasbor/</a><br>
+  <sub>Latihan alur pesanan sampai faktur di portal Karya Inovasi, dapat dibuka langsung di peramban tanpa instalasi dan tanpa login.</sub>
+</p>
+
 Kumpulan contoh praktik untuk buku **Sistem Informasi Manajemen** (Singgalen, 2026). Semua contoh bertema pariwisata, dapat dijalankan di komputer sendiri, dan memakai data fiktif atau sintetis. Repositori ini tidak berisi kredensial sungguhan.
 
 | Folder | Subbab buku | Isi | Alat |
